@@ -1,7 +1,0 @@
-geo_sample_id,condition,count_column,cell_line,treatment,timepoint,replicate
-GSM7030651,Control,Control_3D_R1,A549,Control,3 days,1
-GSM7030652,Control,Control_3D_R2,A549,Control,3 days,2
-GSM7030653,Control,Control_3D_R3,A549,Control,3 days,3
-GSM7030654,Propionate,SP_3D_R1,A549,Sodium propionate,3 days,1
-GSM7030655,Propionate,SP_3D_R2,A549,Sodium propionate,3 days,2
-GSM7030656,Propionate,SP_3D_R3,A549,Sodium propionate,3 days,3
