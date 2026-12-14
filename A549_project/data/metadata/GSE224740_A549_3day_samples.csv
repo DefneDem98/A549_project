@@ -1,0 +1,7 @@
+geo_sample_id,condition,count_column
+GSM7030651,Control,Control_3D_R1
+GSM7030652,Control,Control_3D_R2
+GSM7030653,Control,Control_3D_R3
+GSM7030654,Propionate,SP_3D_R1
+GSM7030655,Propionate,SP_3D_R2
+GSM7030656,Propionate,SP_3D_R3
